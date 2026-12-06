@@ -6,9 +6,9 @@
       "title": {
         "en": "af_heart"
       },
-      "bundle": "/packs/08ddd7f1af40.zip",
-      "bytes": 17707495,
-      "sha256": "08ddd7f1af40f65e0f08ea9fdce3b04bee682fb29482ea16edf4f8ea5ff94852",
+      "bundle": "/packs/3d7b36017b10.zip",
+      "bytes": 19050096,
+      "sha256": "3d7b36017b1086995629855607449e2b27ae0b0c29071790c99d1d84ac056ebb",
       "required": false
     },
     {
@@ -16,9 +16,9 @@
       "title": {
         "en": "am_michael"
       },
-      "bundle": "/packs/3df8e1874ac9.zip",
-      "bytes": 18416550,
-      "sha256": "3df8e1874ac9a4c641a71ad5694aa151ab1a101db3b84b5a058130a4959ac715",
+      "bundle": "/packs/fa9740565be3.zip",
+      "bytes": 20035829,
+      "sha256": "fa9740565be3c46d6203b962eb1a8be23f9c9e13e5e18391cc3f897c7955ebaf",
       "required": false
     }
   ]
