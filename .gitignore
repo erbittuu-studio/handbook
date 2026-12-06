@@ -17,3 +17,8 @@ content/*/crypto.py
 content/*/steps/
 content/*/README.md
 content/*/SVGFormat/
+content/*/voice-lines.json
+__pycache__/
+
+# Voice clips before encryption: steps/voice.py publishes them into content/*/voice/
+VoiceRaw/
