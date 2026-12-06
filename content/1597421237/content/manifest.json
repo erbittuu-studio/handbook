@@ -21,16 +21,16 @@
     "en": true
   },
   "manifestVersion": 1,
-  "generatedAt": "2026-09-24T16:17:43Z",
+  "generatedAt": "2026-12-06T19:15:11Z",
   "items": [
     {
       "id": "11",
       "title": {
         "en": "ABC"
       },
-      "bundle": "/packs/9248780a660e.zip",
-      "bytes": 5483881,
-      "sha256": "9248780a660e20e595849c177eb14af9f96df3ee66f7d765e5cb76511f1ed93e",
+      "bundle": "/packs/970d34c748bb.zip",
+      "bytes": 5001431,
+      "sha256": "970d34c748bb8425bddabf9231104b8994b1722a8d74b3843dcff83b91785f99",
       "required": true
     },
     {
