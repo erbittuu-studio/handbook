@@ -41,6 +41,6 @@
       "painting for kids"
     ]
   },
-  "manifests": ["content"],
+  "manifests": ["content", "worlds"],
   "app": {}
 }
