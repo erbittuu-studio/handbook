@@ -44,6 +44,6 @@
   "manifests": ["content", "worlds"],
   "app": {},
   "announcements": [
-    { "id": "worlds-2026-12", "items": ["pets", "farm", "jungle", "birds", "bunnies", "trees", "dinos", "magic", "fairies", "garden", "fruits", "treats", "birthday", "music", "alphabet", "numbers", "halloween", "christmas"], "limit": { "popup": 1, "banner": 1, "tag": 1 }, "minVersion": "1.12.1", "from": "2026-12-15", "until": "2027-01-31" }
+    { "id": "worlds-2026-12", "items": ["pets", "farm", "jungle", "birds", "bunnies", "trees", "dinos", "magic", "fairies", "garden", "fruits", "treats", "birthday", "music", "alphabet", "numbers", "halloween", "christmas"], "limit": { "popup": 1, "banner": 1, "tag": 0 }, "minVersion": "1.12.1", "from": "2026-12-15", "until": "2027-01-31" }
   ]
 }

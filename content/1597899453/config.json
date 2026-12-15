@@ -45,6 +45,6 @@
   "manifests": ["content", "festivals", "festivals-multi"],
   "app": {},
   "announcements": [
-    { "id": "mala-2026-12", "items": ["jaap"], "limit": { "banner": 1, "tag": 1 }, "minVersion": "3.12.1", "from": "2026-12-15", "until": "2027-01-31" }
+    { "id": "mala-2026-12", "items": ["jaap"], "limit": { "banner": 1, "tag": 0 }, "minVersion": "3.12.1", "from": "2026-12-15", "until": "2027-01-31" }
   ]
 }
