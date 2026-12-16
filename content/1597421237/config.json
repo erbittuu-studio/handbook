@@ -3,7 +3,7 @@
   "updatedAt": "1970-01-01T00:00:00Z",
   "update": {
     "minimumVersion": "6.12.1",
-    "recommendedVersion": "6.12.1"
+    "recommendedVersion": "6.12.2"
   },
   "maintenance": {
     "enabled": false,
