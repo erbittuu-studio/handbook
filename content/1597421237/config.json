@@ -47,6 +47,6 @@
   "manifests": ["content"],
   "app": {},
   "announcements": [
-    { "id": "trace-2026-12", "items": ["trace"], "limit": { "popup": 1, "banner": 1, "tag": 0 }, "minVersion": "6.12.2", "from": "2026-12-15", "until": "2027-01-31" }
+    { "id": "trace-2026-12", "items": ["trace"], "limit": { "popup": 1, "banner": 1, "tag": 10 }, "minVersion": "6.12.2", "from": "2026-12-15", "until": "2026-12-31" }
   ]
 }

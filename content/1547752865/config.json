@@ -44,6 +44,6 @@
   "manifests": ["content"],
   "app": {},
   "announcements": [
-    { "id": "brushes-2026-12", "items": ["watercolor", "glow", "crayon"], "title": { "en": "Try these brushes!", "de": "Probier diese Pinsel aus!", "es": "¡Prueba estos pinceles!", "fr": "Essayez ces pinceaux !", "ja": "このブラシを使ってみよう！", "ko": "이 브러시를 써 보세요!", "pt-BR": "Experimente estes pincéis!", "zh-Hans": "试试这些画笔！" }, "limit": { "popup": 1, "banner": 1 }, "minVersion": "5.12.1", "from": "2026-12-15", "until": "2027-01-31" }
+    { "id": "brushes-2026-12", "items": ["watercolor", "glow", "crayon"], "title": { "en": "Try these brushes!", "de": "Probier diese Pinsel aus!", "es": "¡Prueba estos pinceles!", "fr": "Essayez ces pinceaux !", "ja": "このブラシを使ってみよう！", "ko": "이 브러시를 써 보세요!", "pt-BR": "Experimente estes pincéis!", "zh-Hans": "试试这些画笔！" }, "limit": { "popup": 1, "banner": 1 }, "minVersion": "5.12.1", "from": "2026-12-15", "until": "2026-12-31" }
   ]
 }
